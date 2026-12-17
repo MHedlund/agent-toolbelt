@@ -10,10 +10,10 @@ Evidence:
 
 ```powershell
 Get-Command python -All
-# C:\Users\marku\AppData\Local\Microsoft\WindowsApps\python.exe
+# %LOCALAPPDATA%\Microsoft\WindowsApps\python.exe
 
 where.exe python
-# C:\Users\marku\AppData\Local\Microsoft\WindowsApps\python.exe
+# %LOCALAPPDATA%\Microsoft\WindowsApps\python.exe
 
 python --version
 # Python was not found; Windows offered installation from Microsoft Store
